@@ -40,17 +40,25 @@ class Game:
             self.seed = time.time_ns()
 
         self.random = np.random.default_rng(seed=self.seed)
-       
-        #start, prod, or action
-        self.step_fn = self.step_start
-        self.action_queue = deque([ActionType.settlement, ActionType.road] * len(self.player_names) * 2)
-        self.to_discard: deque[Player] = deque()
-        self.starting = True
 
         #player info
         self.players = [Player(name, i) for i, name in enumerate(player_names)]
-        self.cur_player = self.players[0]
         self.board = Board(self.players, seed=self.seed)
+
+        #start, prod, or action
+        self.step_fn = self.step_start
+        self.action_queue = deque()
+        for player in self.players:
+            self.action_queue.append((player, ActionType.settlement))
+            self.action_queue.append((player, ActionType.road))
+        for player in reversed(self.players):
+            self.action_queue.append((player, ActionType.settlement))
+            self.action_queue.append((player, ActionType.road))
+
+        self.cur_turn_player = self.players[0]
+        self.cur_player = self.players[0]
+
+        self.starting = True
 
         #current player info for current turn
         self.has_played_dev = False
@@ -73,18 +81,26 @@ class Game:
         #used for logging
         self.info: list[str] = []
         self.logging = logging
+        self.history = {
+            'seed': self.seed,
+            'players': self.player_names,
+            'actions': []
+        }
 
     def log_info(self, msg: str):
         if self.logging:
             self.info.append(msg)
 
     def step(self, action: Action):
+        self.cur_player = self.get_cur_player()
         self.info = []
         r = self.step_fn(action)
+        if r:
+            self.history['actions'].append(action)
         return r
 
     def step_start(self, action: Action):
-        if action.type != self.action_queue[0]:
+        if action.type != self.action_queue[0][1]:
             #invalid action, returns false
             return False
         r = False
@@ -100,19 +116,13 @@ class Game:
                 if len(self.action_queue) == 0:
                     self.step_fn = self.step_main
                     self.starting = False
-                elif len(self.action_queue) < len(self.players) * 2:
-                    #exactly halfway, reverse order
-                    self.advance_player(increment=-1)
-                
-                elif len(self.action_queue) > len(self.players) * 2:
-                    self.advance_player()
         return r
     
     def step_main(self, action: Action):
         use_queue = len(self.action_queue) > 0
         
         if use_queue:
-            if action.type != self.action_queue[0]:
+            if action.type != self.action_queue[0][1]:
                 return False
 
         r = False
@@ -194,7 +204,6 @@ class Game:
             return False
         
         self.pay_cost(self.cur_player, Game.CITY_COST)
-
         self.log_info('built a city')
 
         self.check_victory()
@@ -207,6 +216,8 @@ class Game:
             return False
         if not self.cur_player.can_afford(Game.CITY_COST):
             return False
+        if not np.any(self.cur_player.available_cities):
+            return False
         return True
     
     def place_road(self, action: RoadAction, starting=False):
@@ -218,8 +229,11 @@ class Game:
             return False
     
         self.cur_player.rem_roads -= 1
+
         if self.cur_player.road_dev_count > 0:
             self.cur_player.road_dev_count -= 1
+            if self.cur_player.road_dev_count > 0 and np.any(self.cur_player.available_roads):
+                self.action_queue.append((self.cur_player, ActionType.road))
         elif not starting:
             self.pay_cost(self.cur_player, Game.ROAD_COST)
 
@@ -238,7 +252,9 @@ class Game:
                     return False
                 if not self.cur_player.can_afford(Game.ROAD_COST):
                     return False
-   
+
+        if not np.any(self.cur_player.available_roads):
+            return False
         
         return True
 
@@ -252,18 +268,17 @@ class Game:
 
         match action.dev_type:
             case DevType.knight:
-                self.action_queue.append(ActionType.move_robber)
+                self.action_queue.append((self.cur_player, ActionType.move_robber))
                 self.played_knight = True
             case DevType.monopoly:
-                self.action_queue.append(ActionType.monopoly)
+                self.action_queue.append((self.cur_player, ActionType.monopoly))
             case DevType.road_build:
                 self.cur_player.road_dev_count = min(2, self.cur_player.rem_roads)
-                
-                for _ in range(self.cur_player.road_dev_count):
-                    self.action_queue.append(ActionType.road)
+                if self.cur_player.road_dev_count > 0 and np.any(self.cur_player.available_roads):
+                    self.action_queue.append((self.cur_player, ActionType.road))
 
             case DevType.invention:
-                self.action_queue.append(ActionType.invention)
+                self.action_queue.append((self.cur_player, ActionType.invention))
             case _:
                 #cant play victory point dev card
                 return False
@@ -272,7 +287,15 @@ class Game:
         return True
     
     def can_play_dev(self):
-        return not self.has_played_dev
+        if self.has_played_dev:
+            return False
+        for dev_type in DevType:
+            if dev_type == DevType.victory_point:
+                break
+            if self.cur_player.dev_cards[dev_type] - self.cur_player.dev_cards_cur_turn[dev_type] > 0:
+                return True
+
+        return False
         
     def buy_dev(self, action: BuyDevAction):
         if not self.can_buy_dev():
@@ -307,7 +330,7 @@ class Game:
 
         if roll_n == 7:
             self.handle_discards()
-            self.action_queue.append(ActionType.move_robber)
+            self.action_queue.append((self.cur_player, ActionType.move_robber))
         else:
             self.gen_resources(roll_n)
         return True
@@ -320,20 +343,19 @@ class Game:
         for i in range(idx, idx + len(self.players)):
             player = self.players[i % len(self.players)]
             if np.sum(list(player.resources.values())) >= 7:
-                self.action_queue.append(ActionType.discard)
-                self.to_discard.append(player)
+                self.action_queue.append((player, ActionType.discard))
                 
                 self.log_info(f'{player.name} must discard')
         
     
     def discard(self, action: DiscardAction):
         if len(self.action_queue) > 0:
-            if self.action_queue[0] != ActionType.discard:
+            if self.action_queue[0][1] != ActionType.discard:
                 return False
         else:
             return False
-
-        player = self.to_discard[0]
+        
+        player: Player = self.action_queue[0][0]
         if np.sum(list(action.resources.values())) < np.sum(list(player.resources.values())) // 2:
             return False
         
@@ -341,7 +363,6 @@ class Game:
             return False
         
         self.pay_cost(player, action.resources)
-        self.to_discard.popleft()
 
         return True
 
@@ -393,9 +414,9 @@ class Game:
 
         #only add steal action if more than 1 eligible player to steal from
         if len(steal_candidates) > 1:
-            self.action_queue.append(ActionType.steal)
+            self.action_queue.append((self.cur_player, ActionType.steal))
         elif len(steal_candidates) == 1:
-            self.steal(StealAction(steal_candidates[0]))
+            self.steal(StealAction(steal_candidates[0].index))
 
         #recalculate blocked resources
         for player in self.players:
@@ -419,23 +440,24 @@ class Game:
             #must have a player and must not be self
             if node.player and node.player != self.cur_player and node.player not in candidates:
                 #and must have at least 1 resource
-                if np.any(list(node.player.resources.values())):
+                if np.all(list(node.player.resources.values())):
                     candidates.append(node.player)
         
         return candidates
     
     def steal(self, action: StealAction):
-        if action.player is None:
+        if action.player_idx < 0 or action.player_idx >= len(self.players):
             return False
         #cant steal from yourself
-        if action.player == self.cur_player:
+        if action.player_idx == self.cur_player.index:
             return False
-    
+
+        player = self.players[action.player_idx]
 
         robber_tile = self.board.robber_tile
         for node in robber_tile.adj_nodes:
-            if node.player == action.player:
-                if np.any(list(node.player.resources.values())):
+            if node.player == player:
+                if np.all(list(node.player.resources.values())):
                     resource_arr = np.array(list(node.player.resources.values()))
                     total = np.sum(resource_arr)
                     stolen: Resource = self.random.choice(list(node.player.resources.keys()), p=resource_arr / total)
@@ -443,7 +465,7 @@ class Game:
                     node.player.resources[stolen] -= 1
                     self.cur_player.resources[stolen] += 1
 
-                    self.log_info(f'{self.cur_player.name} stole {stolen.value} from {action.player.name}')
+                    self.log_info(f'{self.cur_player.name} stole {stolen.value} from {player.name}')
 
                     return True
                 else:
@@ -454,7 +476,7 @@ class Game:
         return False
 
     def monopoly(self, action: MonopolyAction):
-        if self.resources[action.resource] == 19:
+        if self.resources[action.resource] + self.cur_player.resources[action.resource] == 19:
             #no one has wanted resource
             #might still be allowed if player is dumb
             return False
@@ -581,17 +603,17 @@ class Game:
                 return True
         return False
     
-    def advance_player(self, increment=1):
+    def advance_player(self):
         self.has_rolled = False
         self.has_played_dev = False
         self.played_knight = False
         for dev_type in DevType:
-            self.cur_player.dev_cards_cur_turn[dev_type] = 0
+            self.cur_turn_player.dev_cards_cur_turn[dev_type] = 0
 
-        idx = self.cur_player.index
+        idx = self.cur_turn_player.index
         idx += 1
         idx %= len(self.players)
-        self.cur_player = self.players[idx]
+        self.cur_turn_player = self.players[idx]
 
     def get_roll_n(self):
         return self.random.choice([i for i in range(2, 13)], p=Game.roll_p)
@@ -615,7 +637,7 @@ class Game:
         obj = dict()
         obj['player_names'] = self.player_names
         obj['cur_player'] = self.cur_player.name
-        obj['expected_action'] = self.action_queue[0].value if len(self.action_queue) > 0 else None
+        obj['expected_action'] = self.action_queue[0][1].value if len(self.action_queue) > 0 else None
         obj['board'] = self.board.to_json_obj()
         obj['players'] = {player.name: player.to_json_obj() for player in self.players}
         obj['info'] = self.info
@@ -632,9 +654,9 @@ class Game:
         return obs
     
     def get_cur_player(self):
-        if len(self.to_discard) > 0:
-            return self.to_discard[0]
-        return self.cur_player
+        if len(self.action_queue) > 0:
+            return self.action_queue[0][0]
+        return self.cur_turn_player
 
     #get the action mask for the current player
     #the other players obviously cant do anything
@@ -654,7 +676,7 @@ class Game:
             action_type_mask[8] = self.can_player_trade()
             #9 - 13 are all false, they can only be forced by the action queue
         else:
-            action_type_mask[ACTION_TYPES.index(self.action_queue[0])] = True
+            action_type_mask[ACTION_TYPES.index(self.action_queue[0][1])] = True
 
         move_robber_mask = np.ones(19, dtype=np.int8)
         move_robber_mask[self.board.robber_tile.index] = False

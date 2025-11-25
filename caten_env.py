@@ -102,6 +102,8 @@ class CatanEnv(AECEnv):
     '''
     seed: game seed
     options:
+        TODO: instead record each successful action, and reconstruct the game from actions.
+              write tests to verify that game logic is deterministic.
         record_history: record the game history. massive overhead (!!!) due to the sheer amount of deepcopy() calls
 
     '''
@@ -117,20 +119,15 @@ class CatanEnv(AECEnv):
         self.rewards = {name: 0 for name in self.agents}
         self._cumulative_rewards = {name: 0 for name in self.agents}
 
+
         if options is None:
             options = {}
 
         self.options = options
 
-        if self.options.get('record_history'):
-            self.game_history = [deepcopy(self.game)]
-
     def step(self, action):
         game_action = self.get_action(action)
-        self.game.step(game_action)
-
-        if self.options.get('record_history'):
-            self.game_history.append(deepcopy(self.game))
+        r = self.game.step(game_action)
 
         if self.game.winner:
             for name in self.agents:
@@ -176,7 +173,7 @@ class CatanEnv(AECEnv):
             case ActionType.move_robber:
                 return action_class(action[1])
             case ActionType.steal:
-                player = self.game.players[action[6]]
+                player = action[6]
                 return action_class(player)
             case ActionType.monopoly:
                 resource = RESOURCE_TYPES_LIST[action[7]]

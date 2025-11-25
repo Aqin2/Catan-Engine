@@ -1,6 +1,15 @@
 from globals import DevType, Resource
 from player import Player
 from enum import Enum
+import json
+from typing import Iterable
+import numpy as np
+
+def enum_resource_dict(obj: dict[str]):
+    return {
+        Resource(key): value
+        for key, value in obj.items()
+    }
 
 class ActionType(Enum):
     end_turn = 'end_turn'
@@ -53,14 +62,14 @@ class RollAction(Action):
 class BankTradeAction(Action):
     def __init__(self, trade_in: dict[Resource, int], trade_for: dict[Resource, int]):
         super().__init__(ActionType.bank_trade)
-        self.trade_in = trade_in
-        self.trade_for = trade_for
+        self.trade_in = enum_resource_dict(trade_in)
+        self.trade_for = enum_resource_dict(trade_for)
 
 class PlayerTradeAction(Action):
     def __init__(self, trade_in: dict[Resource, int], trade_for: dict[Resource, int]):
         super().__init__(ActionType.player_trade)
-        self.trade_in = trade_in
-        self.trade_for = trade_for
+        self.trade_in = enum_resource_dict(trade_in)
+        self.trade_for = enum_resource_dict(trade_for)
 
 class MoveRobberAction(Action):
     def __init__(self, tile_idx):
@@ -68,24 +77,24 @@ class MoveRobberAction(Action):
         self.tile_idx = tile_idx
 
 class StealAction(Action):
-    def __init__(self, player: Player):
+    def __init__(self, player_idx: int):
         super().__init__(ActionType.steal)
-        self.player = player
+        self.player_idx = player_idx
 
 class MonopolyAction(Action):
     def __init__(self, resource: Resource):
         super().__init__(ActionType.monopoly)
-        self.resource = resource
+        self.resource = Resource(resource)
 
 class InventionAction(Action):
     def __init__(self, resources: dict[Resource, int]):
         super().__init__(ActionType.invention)
-        self.resources = resources
+        self.resources = enum_resource_dict(resources)
     
 class DiscardAction(Action):
     def __init__(self, resources: dict[Resource, int]):
         super().__init__(ActionType.discard)
-        self.resources = resources
+        self.resources = enum_resource_dict(resources)
 
 class EndTurnAction(Action):
     def __init__(self):
@@ -110,6 +119,36 @@ ACTION_TYPES_DICT = {
 
 ACTION_TYPES = list(ACTION_TYPES_DICT.keys())
 ACTION_CLASSES = list(ACTION_TYPES_DICT.values())
+
+def to_json_obj(action: Action):
+    def sanitize(obj):
+        if isinstance(obj, np.number):
+            return obj.item()
+
+        if isinstance(obj, Enum):
+            return obj.value
+        
+        if isinstance(obj, dict):
+            return {
+                sanitize(key): sanitize(value)
+                for key, value in obj.items()
+            }
+        
+        if isinstance(obj, list):
+            return [sanitize(item) for item in obj]
+
+        if isinstance(obj, tuple):
+            return tuple(sanitize(item) for item in obj)
+        
+        return obj
+
+    obj = sanitize(vars(action))
+    del obj['type']
+    return {
+        'type': action.type.value,
+        'kwargs': obj
+    }
+
 
 def create_action(type: str | ActionType, kwargs: dict[str]):
     try:

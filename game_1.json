@@ -1,0 +1,2747 @@
+{
+  "seed": 1763422244757152000,
+  "players": [
+    "a_0",
+    "b_1",
+    "c_2",
+    "d_3"
+  ],
+  "actions": [
+    {
+      "type": "settlement",
+      "kwargs": {
+        "node_idx": 36
+      }
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 48
+      }
+    },
+    {
+      "type": "settlement",
+      "kwargs": {
+        "node_idx": 51
+      }
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 68
+      }
+    },
+    {
+      "type": "settlement",
+      "kwargs": {
+        "node_idx": 12
+      }
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 15
+      }
+    },
+    {
+      "type": "settlement",
+      "kwargs": {
+        "node_idx": 43
+      }
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 56
+      }
+    },
+    {
+      "type": "settlement",
+      "kwargs": {
+        "node_idx": 30
+      }
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 57
+      }
+    },
+    {
+      "type": "settlement",
+      "kwargs": {
+        "node_idx": 21
+      }
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 26
+      }
+    },
+    {
+      "type": "settlement",
+      "kwargs": {
+        "node_idx": 23
+      }
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 66
+      }
+    },
+    {
+      "type": "settlement",
+      "kwargs": {
+        "node_idx": 2
+      }
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 13
+      }
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "buy_dev",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 3,
+          "wheat": 0,
+          "ore": 1
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 12
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "buy_dev",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 2
+      }
+    },
+    {
+      "type": "buy_dev",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 16
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 7
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "buy_dev",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 9
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 4,
+          "wheat": 3,
+          "ore": 1
+        }
+      }
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 2,
+          "wood": 1,
+          "wool": 0,
+          "wheat": 0,
+          "ore": 1
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 3
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 7
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 1,
+          "wheat": 3,
+          "ore": 0
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 16
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 4
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "city",
+      "kwargs": {
+        "node_idx": 36
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 6,
+          "wheat": 0,
+          "ore": 0
+        }
+      }
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 0,
+          "wheat": 0,
+          "ore": 3
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 11
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 10
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 2,
+          "wood": 1,
+          "wool": 0,
+          "wheat": 0,
+          "ore": 2
+        }
+      }
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 3,
+          "wheat": 1,
+          "ore": 2
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 5
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 7
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 1,
+          "wool": 2,
+          "wheat": 0,
+          "ore": 2
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 2
+      }
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 11
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 4
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 1
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 17
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 19
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 4,
+          "wheat": 1,
+          "ore": 0
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 5
+      }
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 0
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 13
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 3,
+          "wheat": 1,
+          "ore": 0
+        }
+      }
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 2,
+          "wheat": 3,
+          "ore": 1
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 0
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "buy_dev",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 15
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 38
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "city",
+      "kwargs": {
+        "node_idx": 2
+      }
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 14
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 13
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "buy_dev",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 18
+      }
+    },
+    {
+      "type": "buy_dev",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 6,
+          "wheat": 0,
+          "ore": 0
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 2
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 9
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 17
+      }
+    },
+    {
+      "type": "buy_dev",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "buy_dev",
+      "kwargs": {}
+    },
+    {
+      "type": "buy_dev",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 58
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 15
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "buy_dev",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "monopoly"
+      }
+    },
+    {
+      "type": "monopoly",
+      "kwargs": {
+        "resource": "ore"
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 5,
+          "wheat": 0,
+          "ore": 14
+        }
+      }
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 6,
+          "wood": 0,
+          "wool": 0,
+          "wheat": 0,
+          "ore": 1
+        }
+      }
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 4,
+          "wheat": 3,
+          "ore": 0
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 14
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 3,
+          "wool": 4,
+          "wheat": 0,
+          "ore": 1
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 13
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 9
+      }
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 1
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "monopoly"
+      }
+    },
+    {
+      "type": "monopoly",
+      "kwargs": {
+        "resource": "wheat"
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "monopoly"
+      }
+    },
+    {
+      "type": "monopoly",
+      "kwargs": {
+        "resource": "wool"
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 59
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 40
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "buy_dev",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 1,
+          "wool": 7,
+          "wheat": 1,
+          "ore": 1
+        }
+      }
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 1,
+          "wheat": 5,
+          "ore": 0
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 3
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 41
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 7
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 0,
+          "wheat": 5,
+          "ore": 2
+        }
+      }
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 1,
+          "wool": 1,
+          "wheat": 0,
+          "ore": 1
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 11
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 3
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 1,
+          "wool": 2,
+          "wheat": 1,
+          "ore": 0
+        }
+      }
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 0,
+          "wheat": 3,
+          "ore": 2
+        }
+      }
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 4,
+          "wheat": 1,
+          "ore": 0
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 10
+      }
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 4
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 20
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 2
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 60
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "monopoly"
+      }
+    },
+    {
+      "type": "monopoly",
+      "kwargs": {
+        "resource": "wood"
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 17
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 2,
+          "wheat": 1,
+          "ore": 0
+        }
+      }
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 4,
+          "wheat": 0,
+          "ore": 2
+        }
+      }
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 1,
+          "wool": 2,
+          "wheat": 0,
+          "ore": 5
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 12
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 7
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 9
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 5
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 1,
+          "wool": 2,
+          "wheat": 0,
+          "ore": 2
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 4
+      }
+    },
+    {
+      "type": "buy_dev",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "monopoly"
+      }
+    },
+    {
+      "type": "monopoly",
+      "kwargs": {
+        "resource": "wool"
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 5,
+          "wheat": 0,
+          "ore": 3
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 2
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "buy_dev",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 18
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 5
+      }
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "monopoly"
+      }
+    },
+    {
+      "type": "monopoly",
+      "kwargs": {
+        "resource": "wool"
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "monopoly"
+      }
+    },
+    {
+      "type": "monopoly",
+      "kwargs": {
+        "resource": "wood"
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "monopoly"
+      }
+    },
+    {
+      "type": "monopoly",
+      "kwargs": {
+        "resource": "brick"
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 6,
+          "wood": 0,
+          "wool": 7,
+          "wheat": 2,
+          "ore": 0
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 17
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "buy_dev",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "monopoly"
+      }
+    },
+    {
+      "type": "monopoly",
+      "kwargs": {
+        "resource": "brick"
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 3,
+          "wool": 1,
+          "wheat": 1,
+          "ore": 1
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 10
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 17
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "road",
+      "kwargs": {
+        "edge_idx": 39
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "buy_dev",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 1,
+          "wheat": 3,
+          "ore": 0
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 1
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 1,
+          "wood": 0,
+          "wool": 0,
+          "wheat": 1,
+          "ore": 2
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 17
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 0,
+          "wool": 4,
+          "wheat": 5,
+          "ore": 2
+        }
+      }
+    },
+    {
+      "type": "discard",
+      "kwargs": {
+        "resources": {
+          "brick": 0,
+          "wood": 1,
+          "wool": 6,
+          "wheat": 0,
+          "ore": 2
+        }
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 10
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "monopoly"
+      }
+    },
+    {
+      "type": "monopoly",
+      "kwargs": {
+        "resource": "wool"
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 2
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "play_dev",
+      "kwargs": {
+        "dev_type": "knight"
+      }
+    },
+    {
+      "type": "move_robber",
+      "kwargs": {
+        "tile_idx": 13
+      }
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    },
+    {
+      "type": "end_turn",
+      "kwargs": {}
+    },
+    {
+      "type": "roll",
+      "kwargs": {}
+    }
+  ]
+}
